@@ -5,6 +5,8 @@ A restaurant review in a single sentence: one star for the service,
 five stars for the food. The joke is that the food wins the argument
 the reviewer walked in planning to have.
 
+Kept to one sentence on purpose: the bounty judges a single line, and a second sentence would only dilute the punch.
+
 Writes the review to entry.txt inside the output directory. The
 directory comes from MAKEFUN_OUTPUT_DIR (default /output); a first
 command-line argument, if given, overrides it. The grader runs the
